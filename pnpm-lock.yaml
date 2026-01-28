@@ -54,7 +54,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
       wait-on:
         specifier: 8.0.3
         version: 8.0.3
@@ -117,7 +117,7 @@ importers:
         version: 11.14.1(@emotion/react@11.14.0(@types/react@19.2.2)(react@19.2.1))(@types/react@19.2.2)(react@19.2.1)
       '@fumadocs/mdx-remote':
         specifier: 1.3.0
-        version: 1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
+        version: 1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
       '@headlessui/react':
         specifier: ^2.2.4
         version: 2.2.9(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
@@ -156,10 +156,10 @@ importers:
         version: 5.18.0(@emotion/react@11.14.0(@types/react@19.2.2)(react@19.2.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.2.2)(react@19.2.1))(@types/react@19.2.2)(react@19.2.1))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@polar-sh/better-auth':
         specifier: ^1.1.9
-        version: 1.1.9(@polar-sh/sdk@0.34.17)(@stripe/react-stripe-js@3.10.0(@stripe/stripe-js@7.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(@stripe/stripe-js@7.9.0)(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(better-auth@1.4.5(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(zod@3.25.76)
+        version: 1.1.9(@polar-sh/sdk@0.34.17)(@stripe/react-stripe-js@3.10.0(@stripe/stripe-js@7.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(@stripe/stripe-js@7.9.0)(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(better-auth@1.4.5(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(zod@3.25.76)
       '@polar-sh/nextjs':
         specifier: ^0.4.9
-        version: 0.4.9(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))
+        version: 0.4.9(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))
       '@polar-sh/sdk':
         specifier: ^0.34.17
         version: 0.34.17
@@ -171,7 +171,7 @@ importers:
         version: 4.3.1(react@19.2.1)
       '@sentry/nextjs':
         specifier: 9.14.0
-        version: 9.14.0(@opentelemetry/context-async-hooks@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/core@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/instrumentation@0.57.2(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.0))(encoding@0.1.13)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)(webpack@5.98.0)
+        version: 9.14.0(@opentelemetry/context-async-hooks@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/core@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/instrumentation@0.57.2(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.0))(encoding@0.1.13)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)(webpack@5.98.0)
       '@shikijs/core':
         specifier: ^3.19.0
         version: 3.19.0
@@ -225,7 +225,7 @@ importers:
         version: 3.6.8(@uppy/core@3.13.1)
       '@vercel/analytics':
         specifier: ^1.5.0
-        version: 1.5.0(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
+        version: 1.5.0(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
       '@vercel/og':
         specifier: ^0.6.8
         version: 0.6.8
@@ -240,7 +240,7 @@ importers:
         version: 19.1.0-rc.2
       better-auth:
         specifier: ^1.4.5
-        version: 1.4.5(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 1.4.5(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       better-sqlite3:
         specifier: ^11.10.0
         version: 11.10.0
@@ -258,28 +258,28 @@ importers:
         version: 11.18.2(@emotion/is-prop-valid@1.4.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       fumadocs-core:
         specifier: 15.5.4
-        version: 15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        version: 15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       fumadocs-docgen:
         specifier: 2.0.1
         version: 2.0.1
       fumadocs-mdx:
         specifier: 11.6.9
-        version: 11.6.9(@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1))(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+        version: 11.6.9(@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1))(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
       fumadocs-twoslash:
         specifier: 3.1.4
-        version: 3.1.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(typescript@5.9.3)
+        version: 3.1.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(typescript@5.9.3)
       fumadocs-typescript:
         specifier: 4.0.6
         version: 4.0.6(@types/react@19.2.2)(typescript@5.9.3)
       fumadocs-ui:
         specifier: 15.5.4
-        version: 15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14)
+        version: 15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14)
       import-in-the-middle:
         specifier: ^1.15.0
         version: 1.15.0
       next:
-        specifier: 15.5.9
-        version: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+        specifier: 16.1.5
+        version: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       nodemailer:
         specifier: ^7.0.11
         version: 7.0.11
@@ -437,10 +437,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/02-block-objects:
     dependencies:
@@ -483,10 +483,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/03-multi-column:
     dependencies:
@@ -532,10 +532,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/04-default-blocks:
     dependencies:
@@ -578,10 +578,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/05-removing-default-blocks:
     dependencies:
@@ -624,10 +624,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/06-block-manipulation:
     dependencies:
@@ -670,10 +670,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/07-selection-blocks:
     dependencies:
@@ -716,10 +716,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/08-ariakit:
     dependencies:
@@ -762,10 +762,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/09-shadcn:
     dependencies:
@@ -808,7 +808,7 @@ importers:
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.1.14
-        version: 4.1.14(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.1.14(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       '@types/react':
         specifier: ^19.2.2
         version: 19.2.2
@@ -817,10 +817,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/10-localization:
     dependencies:
@@ -863,10 +863,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/11-custom-placeholder:
     dependencies:
@@ -909,10 +909,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/12-multi-editor:
     dependencies:
@@ -955,10 +955,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/13-custom-paste-handler:
     dependencies:
@@ -1001,10 +1001,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/14-editor-scrollable:
     dependencies:
@@ -1047,10 +1047,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/14-shadowdom:
     dependencies:
@@ -1093,10 +1093,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/01-basic/testing:
     dependencies:
@@ -1139,10 +1139,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/02-backend/01-file-uploading:
     dependencies:
@@ -1185,10 +1185,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/02-backend/02-saving-loading:
     dependencies:
@@ -1231,10 +1231,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/02-backend/03-s3:
     dependencies:
@@ -1283,10 +1283,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/02-backend/04-rendering-static-documents:
     dependencies:
@@ -1332,10 +1332,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/01-ui-elements-remove:
     dependencies:
@@ -1378,10 +1378,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/02-formatting-toolbar-buttons:
     dependencies:
@@ -1424,10 +1424,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/03-formatting-toolbar-block-type-items:
     dependencies:
@@ -1473,10 +1473,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/04-side-menu-buttons:
     dependencies:
@@ -1522,10 +1522,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/05-side-menu-drag-handle-items:
     dependencies:
@@ -1571,10 +1571,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/06-suggestion-menus-slash-menu-items:
     dependencies:
@@ -1620,10 +1620,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/07-suggestion-menus-slash-menu-component:
     dependencies:
@@ -1666,10 +1666,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/08-suggestion-menus-emoji-picker-columns:
     dependencies:
@@ -1712,10 +1712,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/09-suggestion-menus-emoji-picker-component:
     dependencies:
@@ -1758,10 +1758,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/10-suggestion-menus-grid-mentions:
     dependencies:
@@ -1804,10 +1804,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/11-uppy-file-panel:
     dependencies:
@@ -1886,10 +1886,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/12-static-formatting-toolbar:
     dependencies:
@@ -1932,10 +1932,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/13-custom-ui:
     dependencies:
@@ -1990,10 +1990,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/14-experimental-mobile-formatting-toolbar:
     dependencies:
@@ -2036,10 +2036,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/15-advanced-tables:
     dependencies:
@@ -2082,10 +2082,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/16-link-toolbar-buttons:
     dependencies:
@@ -2128,10 +2128,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/03-ui-components/17-advanced-tables-2:
     dependencies:
@@ -2174,10 +2174,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/01-theming-dom-attributes:
     dependencies:
@@ -2220,10 +2220,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/02-changing-font:
     dependencies:
@@ -2266,10 +2266,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/03-theming-css:
     dependencies:
@@ -2312,10 +2312,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/04-theming-css-variables:
     dependencies:
@@ -2358,10 +2358,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/05-theming-css-variables-code:
     dependencies:
@@ -2404,10 +2404,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/06-code-block:
     dependencies:
@@ -2453,10 +2453,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/04-theming/07-custom-code-block:
     dependencies:
@@ -2517,10 +2517,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/01-converting-blocks-to-html:
     dependencies:
@@ -2563,10 +2563,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/02-converting-blocks-from-html:
     dependencies:
@@ -2609,10 +2609,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/03-converting-blocks-to-md:
     dependencies:
@@ -2655,10 +2655,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/04-converting-blocks-from-md:
     dependencies:
@@ -2701,10 +2701,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/05-converting-blocks-to-pdf:
     dependencies:
@@ -2756,10 +2756,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/06-converting-blocks-to-docx:
     dependencies:
@@ -2811,10 +2811,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/07-converting-blocks-to-odt:
     dependencies:
@@ -2863,10 +2863,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/05-interoperability/08-converting-blocks-to-react-email:
     dependencies:
@@ -2915,10 +2915,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/01-alert-block:
     dependencies:
@@ -2964,10 +2964,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/02-suggestion-menus-mentions:
     dependencies:
@@ -3010,10 +3010,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/03-font-style:
     dependencies:
@@ -3059,10 +3059,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/04-pdf-file-block:
     dependencies:
@@ -3108,10 +3108,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/05-alert-block-full-ux:
     dependencies:
@@ -3157,10 +3157,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/06-toggleable-blocks:
     dependencies:
@@ -3203,10 +3203,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/07-configuring-blocks:
     dependencies:
@@ -3249,10 +3249,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/draggable-inline-content:
     dependencies:
@@ -3295,10 +3295,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/react-custom-blocks:
     dependencies:
@@ -3341,10 +3341,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/react-custom-inline-content:
     dependencies:
@@ -3387,10 +3387,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/06-custom-schema/react-custom-styles:
     dependencies:
@@ -3433,10 +3433,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/01-partykit:
     dependencies:
@@ -3485,10 +3485,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/02-liveblocks:
     dependencies:
@@ -3549,10 +3549,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/03-y-sweet:
     dependencies:
@@ -3598,10 +3598,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/04-electric-sql:
     dependencies:
@@ -3644,10 +3644,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/05-comments:
     dependencies:
@@ -3693,10 +3693,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/06-comments-with-sidebar:
     dependencies:
@@ -3745,10 +3745,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/07-ghost-writer:
     dependencies:
@@ -3797,10 +3797,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/07-collaboration/08-forking:
     dependencies:
@@ -3849,10 +3849,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/08-extensions/01-tiptap-arrow-conversion:
     dependencies:
@@ -3898,10 +3898,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/01-minimal:
     dependencies:
@@ -3950,10 +3950,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/02-playground:
     dependencies:
@@ -4002,10 +4002,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/03-custom-ai-menu-items:
     dependencies:
@@ -4057,10 +4057,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/04-with-collaboration:
     dependencies:
@@ -4115,10 +4115,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/05-manual-execution:
     dependencies:
@@ -4173,10 +4173,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/06-client-side-transport:
     dependencies:
@@ -4228,10 +4228,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/09-ai/07-server-persistence:
     dependencies:
@@ -4280,10 +4280,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/vanilla-js/react-vanilla-custom-blocks:
     dependencies:
@@ -4326,10 +4326,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/vanilla-js/react-vanilla-custom-inline-content:
     dependencies:
@@ -4372,10 +4372,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   examples/vanilla-js/react-vanilla-custom-styles:
     dependencies:
@@ -4418,10 +4418,10 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   packages/ariakit:
     dependencies:
@@ -4443,7 +4443,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       eslint:
         specifier: ^8.57.1
         version: 8.57.1
@@ -4464,13 +4464,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
 
   packages/code-block:
     dependencies:
@@ -4507,13 +4507,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/core:
     dependencies:
@@ -4667,13 +4667,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/dev-scripts:
     dependencies:
@@ -4738,7 +4738,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       eslint:
         specifier: ^8.57.1
         version: 8.57.1
@@ -4759,13 +4759,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
 
   packages/react:
     dependencies:
@@ -4832,7 +4832,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       eslint:
         specifier: ^8.57.1
         version: 8.57.1
@@ -4853,16 +4853,16 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/server-util:
     dependencies:
@@ -4917,13 +4917,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/shadcn:
     dependencies:
@@ -4999,7 +4999,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
       eslint:
         specifier: ^8.57.1
         version: 8.57.1
@@ -5020,13 +5020,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
 
   packages/xl-ai:
     dependencies:
@@ -5147,7 +5147,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       '@vitest/runner':
         specifier: ^2.1.9
         version: 2.1.9
@@ -5180,16 +5180,16 @@ importers:
         version: 6.22.0
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/xl-ai-server:
     dependencies:
@@ -5241,19 +5241,19 @@ importers:
         version: 6.22.0
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-node:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vite-plugin-externalize-deps:
         specifier: ^0.8.0
-        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/xl-docx-exporter:
     dependencies:
@@ -5299,13 +5299,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
       xml-formatter:
         specifier: ^3.6.7
         version: 3.6.7
@@ -5360,13 +5360,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/xl-multi-column:
     dependencies:
@@ -5430,13 +5430,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@21.1.2(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@21.1.2(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   packages/xl-odt-exporter:
     dependencies:
@@ -5479,13 +5479,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
       xml-formatter:
         specifier: ^3.6.7
         version: 3.6.7
@@ -5552,13 +5552,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   playground:
     dependencies:
@@ -5712,7 +5712,7 @@ importers:
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.1.14
-        version: 4.1.14(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+        version: 4.1.14(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
       '@types/react':
         specifier: ^19.2.2
         version: 19.2.2
@@ -5721,7 +5721,7 @@ importers:
         version: 19.2.2(@types/react@19.2.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+        version: 4.7.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
       eslint:
         specifier: ^8.57.1
         version: 8.57.1
@@ -5739,13 +5739,13 @@ importers:
         version: 1.4.0
       vite:
         specifier: ^6.4.0
-        version: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+        version: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+        version: 1.8.1(eslint@8.57.1)(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
       vite-plugin-inspect:
         specifier: 11.1.0
-        version: 11.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+        version: 11.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
 
   shared:
     dependencies:
@@ -5782,7 +5782,7 @@ importers:
         version: link:../packages/shadcn
       '@playwright/experimental-ct-react':
         specifier: 1.51.1
-        version: 1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))(yaml@2.8.1)
+        version: 1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))(yaml@2.8.1)
       '@playwright/test':
         specifier: 1.51.1
         version: 1.51.1
@@ -5818,13 +5818,13 @@ importers:
         version: 5.0.10
       vite:
         specifier: ^5.4.21
-        version: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+        version: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
       vite-plugin-eslint:
         specifier: ^1.8.1
-        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+        version: 1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
       vitest:
         specifier: ^2.1.9
-        version: 2.1.9(@types/node@20.19.22)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(terser@5.44.1)
+        version: 2.1.9(@types/node@20.19.22)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(terser@5.46.0)
 
 packages:
 
@@ -6085,6 +6085,10 @@ packages:
     resolution: {integrity: sha512-cjQ7ZlQ0Mv3b47hABuTevyTuYN4i+loJKGeV9flcCgIK37cCXRh+L1bd3iBHlynerhQ7BhCkn2BPbQUL+rGqFg==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/code-frame@7.28.6':
+    resolution: {integrity: sha512-JYgintcMjRiCvS8mMECzaEn+m3PfoQiyqukOMCCVQtoJGYJw8j/8LBJEiqkHLkfwCcs74E3pbAUFNg7d9VNJ+Q==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/compat-data@7.28.4':
     resolution: {integrity: sha512-YsmSKC29MJwf0gF8Rjjrg5LQCmyh+j/nD8/eP7f+BeoQTKYqs9RoWbjGOdy0+1Ekr68RJZMUOPVQaQisnIo4Rw==}
     engines: {node: '>=6.9.0'}
@@ -6177,6 +6181,10 @@ packages:
 
   '@babel/helper-validator-identifier@7.27.1':
     resolution: {integrity: sha512-D2hP9eA+Sqx1kBZgzxZh0y1trbuU+JoDkiEwqhQ36nodYqJwyEIhPSdMNd7lOm/4io72luTPWH20Yda0xOuUow==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.28.5':
+    resolution: {integrity: sha512-qSs4ifwzKJSV39ucNjsvc6WVHs6b7S03sOh2OcHF9UHfVPqWWALUsNUVzhSBiItjRZoLHx7nIarVjqKVusUZ1Q==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-validator-option@7.27.1':
@@ -6730,6 +6738,10 @@ packages:
     resolution: {integrity: sha512-Q/N6JNWvIvPnLDvjlE1OUBLPQHH6l3CltCEsHIujp45zQUSSh8K+gHnaEX45yAT1nyngnINhvWtzN+Nb9D8RAQ==}
     engines: {node: '>=6.9.0'}
 
+  '@babel/runtime@7.28.6':
+    resolution: {integrity: sha512-05WQkdpL9COIMz4LjTxGpPNCdlpyimKppYNoJ5Di5EUObifl8t4tuLuUBBZEpoLYOmfvIWrsp9fCl0HoPRVTdA==}
+    engines: {node: '>=6.9.0'}
+
   '@babel/template@7.27.2':
     resolution: {integrity: sha512-LPDZ85aEJyYSd18/DkjNh4/y1ntkE5KwUHWTiqgRxruuZL2F1yuHligVHLvcHY2vMHXttKFpJn6LwfI7cw7ODw==}
     engines: {node: '>=6.9.0'}
@@ -6839,6 +6851,9 @@ packages:
 
   '@emnapi/runtime@1.5.0':
     resolution: {integrity: sha512-97/BJ3iXHww3djw6hYIfErCZFee7qCtrneuLa20UXFCOTCfBM2cvQHjWJ2EG0s0MtdNwInarqCTz35i4wWXHsQ==}
+
+  '@emnapi/runtime@1.8.1':
+    resolution: {integrity: sha512-mehfKSMWjjNol8659Z8KxEMrdSJDDot5SXMq00dM8BN4o+CLNXQ0xH2V7EchNHV4RmbZLmmPdEaXZc5H2FXmDg==}
 
   '@emnapi/wasi-threads@1.1.0':
     resolution: {integrity: sha512-WI0DdZ8xFSbgMjR1sFsKABJ/C5OnRrjT06JXbZKexJGrDuPTzZdDYfFlsgcCXCyf+suG5QU2e/y1Wo2V/OapLQ==}
@@ -7473,124 +7488,135 @@ packages:
     resolution: {integrity: sha512-A5P/LfWGFSl6nsckYtjw9da+19jB8hkJ6ACTGcDfEJ0aE+l2n2El7dsVM7UVHZQ9s2lmYMWlrS21YLy2IR1LUw==}
     engines: {node: '>=18'}
 
-  '@img/sharp-darwin-arm64@0.34.4':
-    resolution: {integrity: sha512-sitdlPzDVyvmINUdJle3TNHl+AG9QcwiAMsXmccqsCOMZNIdW2/7S26w0LyU8euiLVzFBL3dXPwVCq/ODnf2vA==}
+  '@img/sharp-darwin-arm64@0.34.5':
+    resolution: {integrity: sha512-imtQ3WMJXbMY4fxb/Ndp6HBTNVtWCUI0WdobyheGf5+ad6xX8VIDO8u2xE4qc/fr08CKG/7dDseFtn6M6g/r3w==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@img/sharp-darwin-x64@0.34.4':
-    resolution: {integrity: sha512-rZheupWIoa3+SOdF/IcUe1ah4ZDpKBGWcsPX6MT0lYniH9micvIU7HQkYTfrx5Xi8u+YqwLtxC/3vl8TQN6rMg==}
+  '@img/sharp-darwin-x64@0.34.5':
+    resolution: {integrity: sha512-YNEFAF/4KQ/PeW0N+r+aVVsoIY0/qxxikF2SWdp+NRkmMB7y9LBZAVqQ4yhGCm/H3H270OSykqmQMKLBhBJDEw==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [darwin]
 
-  '@img/sharp-libvips-darwin-arm64@1.2.3':
-    resolution: {integrity: sha512-QzWAKo7kpHxbuHqUC28DZ9pIKpSi2ts2OJnoIGI26+HMgq92ZZ4vk8iJd4XsxN+tYfNJxzH6W62X5eTcsBymHw==}
+  '@img/sharp-libvips-darwin-arm64@1.2.4':
+    resolution: {integrity: sha512-zqjjo7RatFfFoP0MkQ51jfuFZBnVE2pRiaydKJ1G/rHZvnsrHAOcQALIi9sA5co5xenQdTugCvtb1cuf78Vf4g==}
     cpu: [arm64]
     os: [darwin]
 
-  '@img/sharp-libvips-darwin-x64@1.2.3':
-    resolution: {integrity: sha512-Ju+g2xn1E2AKO6YBhxjj+ACcsPQRHT0bhpglxcEf+3uyPY+/gL8veniKoo96335ZaPo03bdDXMv0t+BBFAbmRA==}
+  '@img/sharp-libvips-darwin-x64@1.2.4':
+    resolution: {integrity: sha512-1IOd5xfVhlGwX+zXv2N93k0yMONvUlANylbJw1eTah8K/Jtpi15KC+WSiaX/nBmbm2HxRM1gZ0nSdjSsrZbGKg==}
     cpu: [x64]
     os: [darwin]
 
-  '@img/sharp-libvips-linux-arm64@1.2.3':
-    resolution: {integrity: sha512-I4RxkXU90cpufazhGPyVujYwfIm9Nk1QDEmiIsaPwdnm013F7RIceaCc87kAH+oUB1ezqEvC6ga4m7MSlqsJvQ==}
+  '@img/sharp-libvips-linux-arm64@1.2.4':
+    resolution: {integrity: sha512-excjX8DfsIcJ10x1Kzr4RcWe1edC9PquDRRPx3YVCvQv+U5p7Yin2s32ftzikXojb1PIFc/9Mt28/y+iRklkrw==}
     cpu: [arm64]
     os: [linux]
 
-  '@img/sharp-libvips-linux-arm@1.2.3':
-    resolution: {integrity: sha512-x1uE93lyP6wEwGvgAIV0gP6zmaL/a0tGzJs/BIDDG0zeBhMnuUPm7ptxGhUbcGs4okDJrk4nxgrmxpib9g6HpA==}
+  '@img/sharp-libvips-linux-arm@1.2.4':
+    resolution: {integrity: sha512-bFI7xcKFELdiNCVov8e44Ia4u2byA+l3XtsAj+Q8tfCwO6BQ8iDojYdvoPMqsKDkuoOo+X6HZA0s0q11ANMQ8A==}
     cpu: [arm]
     os: [linux]
 
-  '@img/sharp-libvips-linux-ppc64@1.2.3':
-    resolution: {integrity: sha512-Y2T7IsQvJLMCBM+pmPbM3bKT/yYJvVtLJGfCs4Sp95SjvnFIjynbjzsa7dY1fRJX45FTSfDksbTp6AGWudiyCg==}
+  '@img/sharp-libvips-linux-ppc64@1.2.4':
+    resolution: {integrity: sha512-FMuvGijLDYG6lW+b/UvyilUWu5Ayu+3r2d1S8notiGCIyYU/76eig1UfMmkZ7vwgOrzKzlQbFSuQfgm7GYUPpA==}
     cpu: [ppc64]
     os: [linux]
 
-  '@img/sharp-libvips-linux-s390x@1.2.3':
-    resolution: {integrity: sha512-RgWrs/gVU7f+K7P+KeHFaBAJlNkD1nIZuVXdQv6S+fNA6syCcoboNjsV2Pou7zNlVdNQoQUpQTk8SWDHUA3y/w==}
+  '@img/sharp-libvips-linux-riscv64@1.2.4':
+    resolution: {integrity: sha512-oVDbcR4zUC0ce82teubSm+x6ETixtKZBh/qbREIOcI3cULzDyb18Sr/Wcyx7NRQeQzOiHTNbZFF1UwPS2scyGA==}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@img/sharp-libvips-linux-s390x@1.2.4':
+    resolution: {integrity: sha512-qmp9VrzgPgMoGZyPvrQHqk02uyjA0/QrTO26Tqk6l4ZV0MPWIW6LTkqOIov+J1yEu7MbFQaDpwdwJKhbJvuRxQ==}
     cpu: [s390x]
     os: [linux]
 
-  '@img/sharp-libvips-linux-x64@1.2.3':
-    resolution: {integrity: sha512-3JU7LmR85K6bBiRzSUc/Ff9JBVIFVvq6bomKE0e63UXGeRw2HPVEjoJke1Yx+iU4rL7/7kUjES4dZ/81Qjhyxg==}
+  '@img/sharp-libvips-linux-x64@1.2.4':
+    resolution: {integrity: sha512-tJxiiLsmHc9Ax1bz3oaOYBURTXGIRDODBqhveVHonrHJ9/+k89qbLl0bcJns+e4t4rvaNBxaEZsFtSfAdquPrw==}
     cpu: [x64]
     os: [linux]
 
-  '@img/sharp-libvips-linuxmusl-arm64@1.2.3':
-    resolution: {integrity: sha512-F9q83RZ8yaCwENw1GieztSfj5msz7GGykG/BA+MOUefvER69K/ubgFHNeSyUu64amHIYKGDs4sRCMzXVj8sEyw==}
+  '@img/sharp-libvips-linuxmusl-arm64@1.2.4':
+    resolution: {integrity: sha512-FVQHuwx1IIuNow9QAbYUzJ+En8KcVm9Lk5+uGUQJHaZmMECZmOlix9HnH7n1TRkXMS0pGxIJokIVB9SuqZGGXw==}
     cpu: [arm64]
     os: [linux]
 
-  '@img/sharp-libvips-linuxmusl-x64@1.2.3':
-    resolution: {integrity: sha512-U5PUY5jbc45ANM6tSJpsgqmBF/VsL6LnxJmIf11kB7J5DctHgqm0SkuXzVWtIY90GnJxKnC/JT251TDnk1fu/g==}
+  '@img/sharp-libvips-linuxmusl-x64@1.2.4':
+    resolution: {integrity: sha512-+LpyBk7L44ZIXwz/VYfglaX/okxezESc6UxDSoyo2Ks6Jxc4Y7sGjpgU9s4PMgqgjj1gZCylTieNamqA1MF7Dg==}
     cpu: [x64]
     os: [linux]
 
-  '@img/sharp-linux-arm64@0.34.4':
-    resolution: {integrity: sha512-YXU1F/mN/Wu786tl72CyJjP/Ngl8mGHN1hST4BGl+hiW5jhCnV2uRVTNOcaYPs73NeT/H8Upm3y9582JVuZHrQ==}
+  '@img/sharp-linux-arm64@0.34.5':
+    resolution: {integrity: sha512-bKQzaJRY/bkPOXyKx5EVup7qkaojECG6NLYswgktOZjaXecSAeCWiZwwiFf3/Y+O1HrauiE3FVsGxFg8c24rZg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [linux]
 
-  '@img/sharp-linux-arm@0.34.4':
-    resolution: {integrity: sha512-Xyam4mlqM0KkTHYVSuc6wXRmM7LGN0P12li03jAnZ3EJWZqj83+hi8Y9UxZUbxsgsK1qOEwg7O0Bc0LjqQVtxA==}
+  '@img/sharp-linux-arm@0.34.5':
+    resolution: {integrity: sha512-9dLqsvwtg1uuXBGZKsxem9595+ujv0sJ6Vi8wcTANSFpwV/GONat5eCkzQo/1O6zRIkh0m/8+5BjrRr7jDUSZw==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm]
     os: [linux]
 
-  '@img/sharp-linux-ppc64@0.34.4':
-    resolution: {integrity: sha512-F4PDtF4Cy8L8hXA2p3TO6s4aDt93v+LKmpcYFLAVdkkD3hSxZzee0rh6/+94FpAynsuMpLX5h+LRsSG3rIciUQ==}
+  '@img/sharp-linux-ppc64@0.34.5':
+    resolution: {integrity: sha512-7zznwNaqW6YtsfrGGDA6BRkISKAAE1Jo0QdpNYXNMHu2+0dTrPflTLNkpc8l7MUP5M16ZJcUvysVWWrMefZquA==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [ppc64]
     os: [linux]
 
-  '@img/sharp-linux-s390x@0.34.4':
-    resolution: {integrity: sha512-qVrZKE9Bsnzy+myf7lFKvng6bQzhNUAYcVORq2P7bDlvmF6u2sCmK2KyEQEBdYk+u3T01pVsPrkj943T1aJAsw==}
+  '@img/sharp-linux-riscv64@0.34.5':
+    resolution: {integrity: sha512-51gJuLPTKa7piYPaVs8GmByo7/U7/7TZOq+cnXJIHZKavIRHAP77e3N2HEl3dgiqdD/w0yUfiJnII77PuDDFdw==}
+    engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@img/sharp-linux-s390x@0.34.5':
+    resolution: {integrity: sha512-nQtCk0PdKfho3eC5MrbQoigJ2gd1CgddUMkabUj+rBevs8tZ2cULOx46E7oyX+04WGfABgIwmMC0VqieTiR4jg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [s390x]
     os: [linux]
 
-  '@img/sharp-linux-x64@0.34.4':
-    resolution: {integrity: sha512-ZfGtcp2xS51iG79c6Vhw9CWqQC8l2Ot8dygxoDoIQPTat/Ov3qAa8qpxSrtAEAJW+UjTXc4yxCjNfxm4h6Xm2A==}
+  '@img/sharp-linux-x64@0.34.5':
+    resolution: {integrity: sha512-MEzd8HPKxVxVenwAa+JRPwEC7QFjoPWuS5NZnBt6B3pu7EG2Ge0id1oLHZpPJdn3OQK+BQDiw9zStiHBTJQQQQ==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [linux]
 
-  '@img/sharp-linuxmusl-arm64@0.34.4':
-    resolution: {integrity: sha512-8hDVvW9eu4yHWnjaOOR8kHVrew1iIX+MUgwxSuH2XyYeNRtLUe4VNioSqbNkB7ZYQJj9rUTT4PyRscyk2PXFKA==}
+  '@img/sharp-linuxmusl-arm64@0.34.5':
+    resolution: {integrity: sha512-fprJR6GtRsMt6Kyfq44IsChVZeGN97gTD331weR1ex1c1rypDEABN6Tm2xa1wE6lYb5DdEnk03NZPqA7Id21yg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [linux]
 
-  '@img/sharp-linuxmusl-x64@0.34.4':
-    resolution: {integrity: sha512-lU0aA5L8QTlfKjpDCEFOZsTYGn3AEiO6db8W5aQDxj0nQkVrZWmN3ZP9sYKWJdtq3PWPhUNlqehWyXpYDcI9Sg==}
+  '@img/sharp-linuxmusl-x64@0.34.5':
+    resolution: {integrity: sha512-Jg8wNT1MUzIvhBFxViqrEhWDGzqymo3sV7z7ZsaWbZNDLXRJZoRGrjulp60YYtV4wfY8VIKcWidjojlLcWrd8Q==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [linux]
 
-  '@img/sharp-wasm32@0.34.4':
-    resolution: {integrity: sha512-33QL6ZO/qpRyG7woB/HUALz28WnTMI2W1jgX3Nu2bypqLIKx/QKMILLJzJjI+SIbvXdG9fUnmrxR7vbi1sTBeA==}
+  '@img/sharp-wasm32@0.34.5':
+    resolution: {integrity: sha512-OdWTEiVkY2PHwqkbBI8frFxQQFekHaSSkUIJkwzclWZe64O1X4UlUjqqqLaPbUpMOQk6FBu/HtlGXNblIs0huw==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [wasm32]
 
-  '@img/sharp-win32-arm64@0.34.4':
-    resolution: {integrity: sha512-2Q250do/5WXTwxW3zjsEuMSv5sUU4Tq9VThWKlU2EYLm4MB7ZeMwF+SFJutldYODXF6jzc6YEOC+VfX0SZQPqA==}
+  '@img/sharp-win32-arm64@0.34.5':
+    resolution: {integrity: sha512-WQ3AgWCWYSb2yt+IG8mnC6Jdk9Whs7O0gxphblsLvdhSpSTtmu69ZG1Gkb6NuvxsNACwiPV6cNSZNzt0KPsw7g==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [win32]
 
-  '@img/sharp-win32-ia32@0.34.4':
-    resolution: {integrity: sha512-3ZeLue5V82dT92CNL6rsal6I2weKw1cYu+rGKm8fOCCtJTR2gYeUfY3FqUnIJsMUPIH68oS5jmZ0NiJ508YpEw==}
+  '@img/sharp-win32-ia32@0.34.5':
+    resolution: {integrity: sha512-FV9m/7NmeCmSHDD5j4+4pNI8Cp3aW+JvLoXcTUo0IqyjSfAZJ8dIUmijx1qaJsIiU+Hosw6xM5KijAWRJCSgNg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [ia32]
     os: [win32]
 
-  '@img/sharp-win32-x64@0.34.4':
-    resolution: {integrity: sha512-xIyj4wpYs8J18sVN3mSQjwrw7fKUqRw+Z5rnHNCy5fYTxigBz81u5mOMPmFumwjcn8+ld1ppptMBCLic1nz6ig==}
+  '@img/sharp-win32-x64@0.34.5':
+    resolution: {integrity: sha512-+29YMsqY2/9eFEiW93eqWnuLcWcufowXewwSNIT6UwZdUUCrM3oFjMWH/Z6/TMmb4hlFenmfAVbpWeup2jryCw==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [win32]
@@ -7896,53 +7922,53 @@ packages:
   '@napi-rs/wasm-runtime@0.2.4':
     resolution: {integrity: sha512-9zESzOO5aDByvhIAsOy9TbpZ0Ur2AJbUI7UT73kcUTS2mxAMHOBaa1st/jAymNoCtvrit99kkzT1FZuXVcgfIQ==}
 
-  '@next/env@15.5.9':
-    resolution: {integrity: sha512-4GlTZ+EJM7WaW2HEZcyU317tIQDjkQIyENDLxYJfSWlfqguN+dHkZgyQTV/7ykvobU7yEH5gKvreNrH4B6QgIg==}
+  '@next/env@16.1.5':
+    resolution: {integrity: sha512-CRSCPJiSZoi4Pn69RYBDI9R7YK2g59vLexPQFXY0eyw+ILevIenCywzg+DqmlBik9zszEnw2HLFOUlLAcJbL7g==}
 
-  '@next/swc-darwin-arm64@15.5.7':
-    resolution: {integrity: sha512-IZwtxCEpI91HVU/rAUOOobWSZv4P2DeTtNaCdHqLcTJU4wdNXgAySvKa/qJCgR5m6KI8UsKDXtO2B31jcaw1Yw==}
+  '@next/swc-darwin-arm64@16.1.5':
+    resolution: {integrity: sha512-eK7Wdm3Hjy/SCL7TevlH0C9chrpeOYWx2iR7guJDaz4zEQKWcS1IMVfMb9UKBFMg1XgzcPTYPIp1Vcpukkjg6Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@next/swc-darwin-x64@15.5.7':
-    resolution: {integrity: sha512-UP6CaDBcqaCBuiq/gfCEJw7sPEoX1aIjZHnBWN9v9qYHQdMKvCKcAVs4OX1vIjeE+tC5EIuwDTVIoXpUes29lg==}
+  '@next/swc-darwin-x64@16.1.5':
+    resolution: {integrity: sha512-foQscSHD1dCuxBmGkbIr6ScAUF6pRoDZP6czajyvmXPAOFNnQUJu2Os1SGELODjKp/ULa4fulnBWoHV3XdPLfA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@15.5.7':
-    resolution: {integrity: sha512-NCslw3GrNIw7OgmRBxHtdWFQYhexoUCq+0oS2ccjyYLtcn1SzGzeM54jpTFonIMUjNbHmpKpziXnpxhSWLcmBA==}
+  '@next/swc-linux-arm64-gnu@16.1.5':
+    resolution: {integrity: sha512-qNIb42o3C02ccIeSeKjacF3HXotGsxh/FMk/rSRmCzOVMtoWH88odn2uZqF8RLsSUWHcAqTgYmPD3pZ03L9ZAA==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-arm64-musl@15.5.7':
-    resolution: {integrity: sha512-nfymt+SE5cvtTrG9u1wdoxBr9bVB7mtKTcj0ltRn6gkP/2Nu1zM5ei8rwP9qKQP0Y//umK+TtkKgNtfboBxRrw==}
+  '@next/swc-linux-arm64-musl@16.1.5':
+    resolution: {integrity: sha512-U+kBxGUY1xMAzDTXmuVMfhaWUZQAwzRaHJ/I6ihtR5SbTVUEaDRiEU9YMjy1obBWpdOBuk1bcm+tsmifYSygfw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
 
-  '@next/swc-linux-x64-gnu@15.5.7':
-    resolution: {integrity: sha512-hvXcZvCaaEbCZcVzcY7E1uXN9xWZfFvkNHwbe/n4OkRhFWrs1J1QV+4U1BN06tXLdaS4DazEGXwgqnu/VMcmqw==}
+  '@next/swc-linux-x64-gnu@16.1.5':
+    resolution: {integrity: sha512-gq2UtoCpN7Ke/7tKaU7i/1L7eFLfhMbXjNghSv0MVGF1dmuoaPeEVDvkDuO/9LVa44h5gqpWeJ4mRRznjDv7LA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-linux-x64-musl@15.5.7':
-    resolution: {integrity: sha512-4IUO539b8FmF0odY6/SqANJdgwn1xs1GkPO5doZugwZ3ETF6JUdckk7RGmsfSf7ws8Qb2YB5It33mvNL/0acqA==}
+  '@next/swc-linux-x64-musl@16.1.5':
+    resolution: {integrity: sha512-bQWSE729PbXT6mMklWLf8dotislPle2L70E9q6iwETYEOt092GDn0c+TTNj26AjmeceSsC4ndyGsK5nKqHYXjQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
 
-  '@next/swc-win32-arm64-msvc@15.5.7':
-    resolution: {integrity: sha512-CpJVTkYI3ZajQkC5vajM7/ApKJUOlm6uP4BknM3XKvJ7VXAvCqSjSLmM0LKdYzn6nBJVSjdclx8nYJSa3xlTgQ==}
+  '@next/swc-win32-arm64-msvc@16.1.5':
+    resolution: {integrity: sha512-LZli0anutkIllMtTAWZlDqdfvjWX/ch8AFK5WgkNTvaqwlouiD1oHM+WW8RXMiL0+vAkAJyAGEzPPjO+hnrSNQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@next/swc-win32-x64-msvc@15.5.7':
-    resolution: {integrity: sha512-gMzgBX164I6DN+9/PGA+9dQiwmTkE4TloBNx8Kv9UiGARsr9Nba7IpcBRA1iTV9vwlYnrE3Uy6I7Aj6qLjQuqw==}
+  '@next/swc-win32-x64-msvc@16.1.5':
+    resolution: {integrity: sha512-7is37HJTNQGhjPpQbkKjKEboHYQnCgpVt/4rBrrln0D9nderNxZ8ZWs8w1fAtzUx7wEyYjQ+/13myFgFj6K2Ng==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -9893,8 +9919,8 @@ packages:
   '@swc/helpers@0.5.15':
     resolution: {integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==}
 
-  '@swc/helpers@0.5.17':
-    resolution: {integrity: sha512-5IKx/Y13RsYd+sauPb2x+U/xZikHjolzfuDgTAl/Tdf3Q8rslRvC19NKDLgAJQ6wsqADk10ntlv08nPFw/gO/A==}
+  '@swc/helpers@0.5.18':
+    resolution: {integrity: sha512-TXTnIcNJQEKwThMMqBXsZ4VGAza6bvN4pa41Rkqoio6QBKMvo+5lexeTMScGCIxtzgQJzElcvIltani+adC5PQ==}
 
   '@tailwindcss/node@4.1.14':
     resolution: {integrity: sha512-hpz+8vFk3Ic2xssIA3e01R6jkmsAhvkQdXlEbRTk6S10xDAtiQiM3FyvZVGsucefq764euO/b8WUW9ysLdThHw==}
@@ -10977,12 +11003,8 @@ packages:
     resolution: {integrity: sha512-lGe34o6EHj9y3Kts9R4ZYs/Gr+6N7MCaMlIFA3F1R2O5/m7K06AxfSeO5530PEERE6/WyEg3lsuyw4GHlPZHog==}
     engines: {node: ^4.5.0 || >= 5.9}
 
-  baseline-browser-mapping@2.8.18:
-    resolution: {integrity: sha512-UYmTpOBwgPScZpS4A+YbapwWuBwasxvO/2IOHArSsAhL/+ZdmATBXTex3t+l2hXwLVYK382ibr/nKoY9GKe86w==}
-    hasBin: true
-
-  baseline-browser-mapping@2.9.11:
-    resolution: {integrity: sha512-Sg0xJUNDU1sJNGdfGWhVHX0kkZ+HWcvmVymJbj6NSgZZmW/8S9Y2HQ5euytnIgakgxN6papOAWiwDo1ctFDcoQ==}
+  baseline-browser-mapping@2.9.19:
+    resolution: {integrity: sha512-ipDqC8FrAl/76p2SSWKSI+H9tFwm7vYqXQrItCuiVPt26Km0jS+NzSsBWAaBusvSbQcfJG+JitdMm+wZAgTYqg==}
     hasBin: true
 
   better-auth@1.4.5:
@@ -11124,11 +11146,8 @@ packages:
   caniuse-lite@1.0.30001751:
     resolution: {integrity: sha512-A0QJhug0Ly64Ii3eIqHu5X51ebln3k4yTUkY1j8drqpWHVreg/VLijN48cZ1bYPiqOQuqpkIKnzr/Ul8V+p6Cw==}
 
-  caniuse-lite@1.0.30001760:
-    resolution: {integrity: sha512-7AAMPcueWELt1p3mi13HR/LHH0TJLT11cnwDJEs3xA4+CK/PLKeO9Kl1oru24htkyUKtkGCvAx4ohB0Ttry8Dw==}
-
-  caniuse-lite@1.0.30001761:
-    resolution: {integrity: sha512-JF9ptu1vP2coz98+5051jZ4PwQgd2ni8A+gYSN7EA7dPKIMf0pDlSUxhdmVOaV3/fYK5uWBkgSXJaRLr4+3A6g==}
+  caniuse-lite@1.0.30001766:
+    resolution: {integrity: sha512-4C0lfJ0/YPjJQHagaE9x2Elb69CIqEPZeG0anQt9SIvIoOH4a4uaRl73IavyO+0qZh6MDLH//DrXThEYKHkmYA==}
 
   canvas@2.11.2:
     resolution: {integrity: sha512-ItanGBMrmRV7Py2Z+Xhs7cT+FNt5K0vPL4p9EZ/UX/Mu7hFbkxSjKF2KVtPwX7UYWp7dRKnrTvReflgrItJbdw==}
@@ -11670,8 +11689,8 @@ packages:
   electron-to-chromium@1.5.237:
     resolution: {integrity: sha512-icUt1NvfhGLar5lSWH3tHNzablaA5js3HVHacQimfP8ViEBOQv+L7DKEuHdbTZ0SKCO1ogTJTIL1Gwk9S6Qvcg==}
 
-  electron-to-chromium@1.5.267:
-    resolution: {integrity: sha512-0Drusm6MVRXSOJpGbaSVgcQsuB4hEkMpHXaVstcPmhu5LIedxs1xNK/nIxmQIU/RPC0+1/o0AVZfBTkTNJOdUw==}
+  electron-to-chromium@1.5.279:
+    resolution: {integrity: sha512-0bblUU5UNdOt5G7XqGiJtpZMONma6WAfq9vsFmtn9x1+joAObr6x1chfqyxFSDCAFwFhCQDrqeAr6MYdpwJ9Hg==}
 
   emoji-mart@5.6.0:
     resolution: {integrity: sha512-eJp3QRe79pjwa+duv+n7+5YsNhRcMl812EcFVwrnRvYKoNPoQb5qxU8DG6Bgwji0akHdp6D4Ln6tYLG58MFSow==}
@@ -13640,9 +13659,9 @@ packages:
   next-validate-link@1.6.3:
     resolution: {integrity: sha512-batZxYlkQQSa8jl0gi1AQd5BlJDY3FG41yecpvBWVIM1t/FnBmbo3cMZZx8sSt4UdrsbLuRE2P3p5s+TsQ8m1A==}
 
-  next@15.5.9:
-    resolution: {integrity: sha512-agNLK89seZEtC5zUHwtut0+tNrc0Xw4FT/Dg+B/VLEo9pAcS9rtTKpek3V6kVcVwsB2YlqMaHdfZL4eLEVYuCg==}
-    engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
+  next@16.1.5:
+    resolution: {integrity: sha512-f+wE+NSbiQgh3DSAlTaw2FwY5yGdVViAtp8TotNQj4kk4Q8Bh1sC/aL9aH+Rg1YAVn18OYXsRDT7U/079jgP7w==}
+    engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.1.0
@@ -14829,8 +14848,8 @@ packages:
   setimmediate@1.0.5:
     resolution: {integrity: sha512-MATJdZp8sLqDl/68LfQmbP8zKPLQNV6BIZoIgrscFDQ+RsvK/BxeDQOgyxKKoh0y/8h3BqVFnCqQ/gd+reiIXA==}
 
-  sharp@0.34.4:
-    resolution: {integrity: sha512-FUH39xp3SBPnxWvd5iib1X8XY7J0K0X7d93sie9CJg2PO8/7gmg89Nve6OjItK53/MlAushNNxteBYfM6DEuoA==}
+  sharp@0.34.5:
+    resolution: {integrity: sha512-Ou9I5Ft9WNcCbXrU9cMgPBcCK8LiwLqcbywW3t4oDV37n1pzpuNLsYiAV8eODnjbtQlSDwZ2cUEeQz4E54Hltg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
 
   shebang-command@2.0.0:
@@ -15170,10 +15189,12 @@ packages:
   tar@6.2.1:
     resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
     engines: {node: '>=10'}
+    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exhorbitant rates) by contacting i@izs.me
 
   tar@7.5.1:
     resolution: {integrity: sha512-nlGpxf+hv0v7GkWBK2V9spgactGOp0qvfWRxUMjqHyzrt3SgwE48DIv/FhqPHJYLHpgW1opq3nERbz5Anq7n1g==}
     engines: {node: '>=18'}
+    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exhorbitant rates) by contacting i@izs.me
 
   terser-webpack-plugin@5.3.16:
     resolution: {integrity: sha512-h9oBFCWrq78NyWWVcSwZarJkZ01c2AyGrzs1crmHZO3QUg9D61Wu4NPjBy69n7JqylFF5y+CsUZYmYEIZ3mR+Q==}
@@ -15191,8 +15212,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.44.1:
-    resolution: {integrity: sha512-t/R3R/n0MSwnnazuPpPNVO60LX0SKL45pyl9YlvxIdkH0Of7D5qM2EVe+yASRIlY5pZ73nclYJfNANGWPwFDZw==}
+  terser@5.46.0:
+    resolution: {integrity: sha512-jTwoImyr/QbOWFFso3YoU3ik0jBBDJ6JTOQiy/J2YxVJdZCc+5u7skhNwiOR3FQIygFqVUPHl7qbbxtjW2K3Qg==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -15745,8 +15766,8 @@ packages:
     engines: {node: '>=12.0.0'}
     hasBin: true
 
-  watchpack@2.4.4:
-    resolution: {integrity: sha512-c5EGNOiyxxV5qmTtAB7rbiXxi1ooX1pQKMLX/MIabJjRA0SJBQOjKF+KSVfHkr9U1cADPon0mRiVe/riyaiDUA==}
+  watchpack@2.5.1:
+    resolution: {integrity: sha512-Zn5uXdcFNIA1+1Ei5McRd+iRzfhENPCe7LeABkJtNulSxjma+l7ltNx55BWZkRlwRnpOgHqxnjyaDgJnNXnqzg==}
     engines: {node: '>=10.13.0'}
 
   wcwidth@1.0.1:
@@ -15786,10 +15807,12 @@ packages:
   whatwg-encoding@2.0.0:
     resolution: {integrity: sha512-p41ogyeMUrw3jWclHWTQg1k05DSVXPLcVxRTYsXUk+ZooOCZLcoYgPZ/HL/D/N+uQPOtcp1me1WhBEaX02mhWg==}
     engines: {node: '>=12'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-encoding@3.1.1:
     resolution: {integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==}
     engines: {node: '>=18'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-mimetype@3.0.0:
     resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
@@ -16666,6 +16689,12 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/code-frame@7.28.6':
+    dependencies:
+      '@babel/helper-validator-identifier': 7.28.5
+      js-tokens: 4.0.0
+      picocolors: 1.1.1
+
   '@babel/compat-data@7.28.4': {}
 
   '@babel/core@7.28.4':
@@ -16806,6 +16835,8 @@ snapshots:
   '@babel/helper-string-parser@7.27.1': {}
 
   '@babel/helper-validator-identifier@7.27.1': {}
+
+  '@babel/helper-validator-identifier@7.28.5': {}
 
   '@babel/helper-validator-option@7.27.1': {}
 
@@ -17486,6 +17517,8 @@ snapshots:
 
   '@babel/runtime@7.28.4': {}
 
+  '@babel/runtime@7.28.6': {}
+
   '@babel/template@7.27.2':
     dependencies:
       '@babel/code-frame': 7.27.1
@@ -17583,6 +17616,11 @@ snapshots:
   '@emnapi/runtime@1.5.0':
     dependencies:
       tslib: 2.8.1
+
+  '@emnapi/runtime@1.8.1':
+    dependencies:
+      tslib: 2.8.1
+    optional: true
 
   '@emnapi/wasi-threads@1.1.0':
     dependencies:
@@ -17960,10 +17998,10 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)':
+  '@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)':
     dependencies:
       '@mdx-js/mdx': 3.1.1
-      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       gray-matter: 4.0.3
       react: 19.2.1
       zod: 3.25.76
@@ -18040,90 +18078,98 @@ snapshots:
   '@img/colour@1.0.0':
     optional: true
 
-  '@img/sharp-darwin-arm64@0.34.4':
+  '@img/sharp-darwin-arm64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-darwin-arm64': 1.2.3
+      '@img/sharp-libvips-darwin-arm64': 1.2.4
     optional: true
 
-  '@img/sharp-darwin-x64@0.34.4':
+  '@img/sharp-darwin-x64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-darwin-x64': 1.2.3
+      '@img/sharp-libvips-darwin-x64': 1.2.4
     optional: true
 
-  '@img/sharp-libvips-darwin-arm64@1.2.3':
+  '@img/sharp-libvips-darwin-arm64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-darwin-x64@1.2.3':
+  '@img/sharp-libvips-darwin-x64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linux-arm64@1.2.3':
+  '@img/sharp-libvips-linux-arm64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linux-arm@1.2.3':
+  '@img/sharp-libvips-linux-arm@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linux-ppc64@1.2.3':
+  '@img/sharp-libvips-linux-ppc64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linux-s390x@1.2.3':
+  '@img/sharp-libvips-linux-riscv64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linux-x64@1.2.3':
+  '@img/sharp-libvips-linux-s390x@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linuxmusl-arm64@1.2.3':
+  '@img/sharp-libvips-linux-x64@1.2.4':
     optional: true
 
-  '@img/sharp-libvips-linuxmusl-x64@1.2.3':
+  '@img/sharp-libvips-linuxmusl-arm64@1.2.4':
     optional: true
 
-  '@img/sharp-linux-arm64@0.34.4':
+  '@img/sharp-libvips-linuxmusl-x64@1.2.4':
+    optional: true
+
+  '@img/sharp-linux-arm64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linux-arm64': 1.2.3
+      '@img/sharp-libvips-linux-arm64': 1.2.4
     optional: true
 
-  '@img/sharp-linux-arm@0.34.4':
+  '@img/sharp-linux-arm@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linux-arm': 1.2.3
+      '@img/sharp-libvips-linux-arm': 1.2.4
     optional: true
 
-  '@img/sharp-linux-ppc64@0.34.4':
+  '@img/sharp-linux-ppc64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linux-ppc64': 1.2.3
+      '@img/sharp-libvips-linux-ppc64': 1.2.4
     optional: true
 
-  '@img/sharp-linux-s390x@0.34.4':
+  '@img/sharp-linux-riscv64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linux-s390x': 1.2.3
+      '@img/sharp-libvips-linux-riscv64': 1.2.4
     optional: true
 
-  '@img/sharp-linux-x64@0.34.4':
+  '@img/sharp-linux-s390x@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linux-x64': 1.2.3
+      '@img/sharp-libvips-linux-s390x': 1.2.4
     optional: true
 
-  '@img/sharp-linuxmusl-arm64@0.34.4':
+  '@img/sharp-linux-x64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linuxmusl-arm64': 1.2.3
+      '@img/sharp-libvips-linux-x64': 1.2.4
     optional: true
 
-  '@img/sharp-linuxmusl-x64@0.34.4':
+  '@img/sharp-linuxmusl-arm64@0.34.5':
     optionalDependencies:
-      '@img/sharp-libvips-linuxmusl-x64': 1.2.3
+      '@img/sharp-libvips-linuxmusl-arm64': 1.2.4
     optional: true
 
-  '@img/sharp-wasm32@0.34.4':
+  '@img/sharp-linuxmusl-x64@0.34.5':
+    optionalDependencies:
+      '@img/sharp-libvips-linuxmusl-x64': 1.2.4
+    optional: true
+
+  '@img/sharp-wasm32@0.34.5':
     dependencies:
-      '@emnapi/runtime': 1.5.0
+      '@emnapi/runtime': 1.8.1
     optional: true
 
-  '@img/sharp-win32-arm64@0.34.4':
+  '@img/sharp-win32-arm64@0.34.5':
     optional: true
 
-  '@img/sharp-win32-ia32@0.34.4':
+  '@img/sharp-win32-ia32@0.34.5':
     optional: true
 
-  '@img/sharp-win32-x64@0.34.4':
+  '@img/sharp-win32-x64@0.34.5':
     optional: true
 
   '@inquirer/ansi@1.0.1': {}
@@ -18552,7 +18598,7 @@ snapshots:
   '@napi-rs/wasm-runtime@0.2.12':
     dependencies:
       '@emnapi/core': 1.5.0
-      '@emnapi/runtime': 1.5.0
+      '@emnapi/runtime': 1.8.1
       '@tybys/wasm-util': 0.10.1
     optional: true
 
@@ -18562,30 +18608,30 @@ snapshots:
       '@emnapi/runtime': 1.5.0
       '@tybys/wasm-util': 0.9.0
 
-  '@next/env@15.5.9': {}
+  '@next/env@16.1.5': {}
 
-  '@next/swc-darwin-arm64@15.5.7':
+  '@next/swc-darwin-arm64@16.1.5':
     optional: true
 
-  '@next/swc-darwin-x64@15.5.7':
+  '@next/swc-darwin-x64@16.1.5':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@15.5.7':
+  '@next/swc-linux-arm64-gnu@16.1.5':
     optional: true
 
-  '@next/swc-linux-arm64-musl@15.5.7':
+  '@next/swc-linux-arm64-musl@16.1.5':
     optional: true
 
-  '@next/swc-linux-x64-gnu@15.5.7':
+  '@next/swc-linux-x64-gnu@16.1.5':
     optional: true
 
-  '@next/swc-linux-x64-musl@15.5.7':
+  '@next/swc-linux-x64-musl@16.1.5':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@15.5.7':
+  '@next/swc-win32-arm64-msvc@16.1.5':
     optional: true
 
-  '@next/swc-win32-x64-msvc@15.5.7':
+  '@next/swc-win32-x64-msvc@16.1.5':
     optional: true
 
   '@nicolo-ribaudo/eslint-scope-5-internals@5.1.1-v1':
@@ -19015,11 +19061,11 @@ snapshots:
   '@pkgjs/parseargs@0.11.0':
     optional: true
 
-  '@playwright/experimental-ct-core@1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)':
+  '@playwright/experimental-ct-core@1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)':
     dependencies:
       playwright: 1.51.1
       playwright-core: 1.51.1
-      vite: 6.4.0(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      vite: 6.4.0(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -19033,10 +19079,10 @@ snapshots:
       - tsx
       - yaml
 
-  '@playwright/experimental-ct-react@1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))(yaml@2.8.1)':
+  '@playwright/experimental-ct-react@1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))(yaml@2.8.1)':
     dependencies:
-      '@playwright/experimental-ct-core': 1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
-      '@vitejs/plugin-react': 4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+      '@playwright/experimental-ct-core': 1.51.1(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
+      '@vitejs/plugin-react': 4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -19062,11 +19108,11 @@ snapshots:
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
 
-  '@polar-sh/better-auth@1.1.9(@polar-sh/sdk@0.34.17)(@stripe/react-stripe-js@3.10.0(@stripe/stripe-js@7.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(@stripe/stripe-js@7.9.0)(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(better-auth@1.4.5(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(zod@3.25.76)':
+  '@polar-sh/better-auth@1.1.9(@polar-sh/sdk@0.34.17)(@stripe/react-stripe-js@3.10.0(@stripe/stripe-js@7.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(@stripe/stripe-js@7.9.0)(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(better-auth@1.4.5(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(zod@3.25.76)':
     dependencies:
       '@polar-sh/checkout': 0.1.12(@stripe/react-stripe-js@3.10.0(@stripe/stripe-js@7.9.0)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(@stripe/stripe-js@7.9.0)(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@polar-sh/sdk': 0.34.17
-      better-auth: 1.4.5(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      better-auth: 1.4.5(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       zod: 3.25.76
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -19094,11 +19140,11 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@polar-sh/nextjs@0.4.9(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))':
+  '@polar-sh/nextjs@0.4.9(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))':
     dependencies:
       '@polar-sh/adapter-utils': 0.2.8
       '@polar-sh/sdk': 0.35.4
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
 
@@ -19753,7 +19799,7 @@ snapshots:
       '@react-aria/interactions': 3.25.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@react-aria/utils': 3.31.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@react-types/shared': 3.32.1(react@19.2.1)
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       clsx: 2.1.1
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
@@ -19764,13 +19810,13 @@ snapshots:
       '@react-aria/utils': 3.31.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@react-stately/flags': 3.1.2
       '@react-types/shared': 3.32.1(react@19.2.1)
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
 
   '@react-aria/ssr@3.9.10(react@19.2.1)':
     dependencies:
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       react: 19.2.1
 
   '@react-aria/utils@3.31.0(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
@@ -19779,7 +19825,7 @@ snapshots:
       '@react-stately/flags': 3.1.2
       '@react-stately/utils': 3.10.8(react@19.2.1)
       '@react-types/shared': 3.32.1(react@19.2.1)
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       clsx: 2.1.1
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
@@ -20067,11 +20113,11 @@ snapshots:
 
   '@react-stately/flags@3.1.2':
     dependencies:
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
 
   '@react-stately/utils@3.10.8(react@19.2.1)':
     dependencies:
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       react: 19.2.1
 
   '@react-types/shared@3.32.1(react@19.2.1)':
@@ -20327,7 +20373,7 @@ snapshots:
 
   '@sentry/core@9.14.0': {}
 
-  '@sentry/nextjs@9.14.0(@opentelemetry/context-async-hooks@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/core@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/instrumentation@0.57.2(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.0))(encoding@0.1.13)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)(webpack@5.98.0)':
+  '@sentry/nextjs@9.14.0(@opentelemetry/context-async-hooks@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/core@1.30.1(@opentelemetry/api@1.9.0))(@opentelemetry/instrumentation@0.57.2(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@1.30.1(@opentelemetry/api@1.9.0))(encoding@0.1.13)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)(webpack@5.98.0)':
     dependencies:
       '@opentelemetry/api': 1.9.0
       '@opentelemetry/semantic-conventions': 1.37.0
@@ -20340,7 +20386,7 @@ snapshots:
       '@sentry/vercel-edge': 9.14.0
       '@sentry/webpack-plugin': 3.3.1(encoding@0.1.13)(webpack@5.98.0)
       chalk: 3.0.0
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       resolve: 1.22.8
       rollup: 4.35.0
       stacktrace-parser: 0.1.11
@@ -20885,7 +20931,7 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@swc/helpers@0.5.17':
+  '@swc/helpers@0.5.18':
     dependencies:
       tslib: 2.8.1
 
@@ -20961,19 +21007,19 @@ snapshots:
       postcss: 8.5.6
       tailwindcss: 4.1.14
 
-  '@tailwindcss/vite@4.1.14(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))':
+  '@tailwindcss/vite@4.1.14(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))':
     dependencies:
       '@tailwindcss/node': 4.1.14
       '@tailwindcss/oxide': 4.1.14
       tailwindcss: 4.1.14
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
-  '@tailwindcss/vite@4.1.14(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))':
+  '@tailwindcss/vite@4.1.14(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))':
     dependencies:
       '@tailwindcss/node': 4.1.14
       '@tailwindcss/oxide': 4.1.14
       tailwindcss: 4.1.14
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
 
   '@tanstack/react-store@0.7.7(react-dom@19.2.1(react@19.2.1))(react@19.2.1)':
     dependencies:
@@ -21002,8 +21048,8 @@ snapshots:
 
   '@testing-library/dom@10.4.0':
     dependencies:
-      '@babel/code-frame': 7.27.1
-      '@babel/runtime': 7.28.4
+      '@babel/code-frame': 7.28.6
+      '@babel/runtime': 7.28.6
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       chalk: 4.1.2
@@ -21620,9 +21666,9 @@ snapshots:
       '@uppy/core': 3.13.1
       '@uppy/utils': 5.9.0
 
-  '@vercel/analytics@1.5.0(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)':
+  '@vercel/analytics@1.5.0(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)':
     optionalDependencies:
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
 
   '@vercel/og@0.6.8':
@@ -21633,7 +21679,7 @@ snapshots:
 
   '@vercel/oidc@3.0.5': {}
 
-  '@vitejs/plugin-react@4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))':
+  '@vitejs/plugin-react@4.7.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))':
     dependencies:
       '@babel/core': 7.28.4
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.4)
@@ -21641,11 +21687,11 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-react@4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))':
+  '@vitejs/plugin-react@4.7.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))':
     dependencies:
       '@babel/core': 7.28.4
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.4)
@@ -21653,11 +21699,11 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))':
     dependencies:
       '@babel/core': 7.28.4
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.4)
@@ -21665,7 +21711,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -21676,23 +21722,23 @@ snapshots:
       chai: 5.3.3
       tinyrainbow: 1.2.0
 
-  '@vitest/mocker@2.1.9(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))':
+  '@vitest/mocker@2.1.9(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))':
     dependencies:
       '@vitest/spy': 2.1.9
       estree-walker: 3.0.3
       magic-string: 0.30.19
     optionalDependencies:
       msw: 2.11.5(@types/node@20.19.22)(typescript@5.9.3)
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
 
-  '@vitest/mocker@2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))':
+  '@vitest/mocker@2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))':
     dependencies:
       '@vitest/spy': 2.1.9
       estree-walker: 3.0.3
       magic-string: 0.30.19
     optionalDependencies:
       msw: 2.11.5(@types/node@24.8.1)(typescript@5.9.3)
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
   '@vitest/pretty-format@2.1.9':
     dependencies:
@@ -21722,7 +21768,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 1.2.0
-      vitest: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1)
+      vitest: 2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0)
 
   '@vitest/utils@2.1.9':
     dependencies:
@@ -22181,11 +22227,9 @@ snapshots:
 
   base64id@2.0.0: {}
 
-  baseline-browser-mapping@2.8.18: {}
+  baseline-browser-mapping@2.9.19: {}
 
-  baseline-browser-mapping@2.9.11: {}
-
-  better-auth@1.4.5(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  better-auth@1.4.5(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@better-auth/core': 1.4.5(@better-auth/utils@0.3.0)(@better-fetch/fetch@1.1.18)(better-call@1.1.4(zod@4.2.1))(jose@6.1.3)(kysely@0.28.9)(nanostores@1.1.0)
       '@better-auth/telemetry': 1.4.5(@better-auth/core@1.4.5(@better-auth/utils@0.3.0)(@better-fetch/fetch@1.1.18)(better-call@1.1.4(zod@4.2.1))(jose@6.1.3)(kysely@0.28.9)(nanostores@1.1.0))
@@ -22201,7 +22245,7 @@ snapshots:
       nanostores: 1.1.0
       zod: 4.2.1
     optionalDependencies:
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
 
@@ -22273,17 +22317,17 @@ snapshots:
 
   browserslist@4.26.3:
     dependencies:
-      baseline-browser-mapping: 2.8.18
-      caniuse-lite: 1.0.30001760
+      baseline-browser-mapping: 2.9.19
+      caniuse-lite: 1.0.30001766
       electron-to-chromium: 1.5.237
       node-releases: 2.0.25
       update-browserslist-db: 1.1.3(browserslist@4.26.3)
 
   browserslist@4.28.1:
     dependencies:
-      baseline-browser-mapping: 2.9.11
-      caniuse-lite: 1.0.30001761
-      electron-to-chromium: 1.5.267
+      baseline-browser-mapping: 2.9.19
+      caniuse-lite: 1.0.30001766
+      electron-to-chromium: 1.5.279
       node-releases: 2.0.27
       update-browserslist-db: 1.2.3(browserslist@4.28.1)
 
@@ -22332,9 +22376,7 @@ snapshots:
 
   caniuse-lite@1.0.30001751: {}
 
-  caniuse-lite@1.0.30001760: {}
-
-  caniuse-lite@1.0.30001761: {}
+  caniuse-lite@1.0.30001766: {}
 
   canvas@2.11.2(encoding@0.1.13):
     dependencies:
@@ -22842,7 +22884,7 @@ snapshots:
 
   electron-to-chromium@1.5.237: {}
 
-  electron-to-chromium@1.5.267: {}
+  electron-to-chromium@1.5.279: {}
 
   emoji-mart@5.6.0: {}
 
@@ -23525,7 +23567,7 @@ snapshots:
 
   fontkit@2.0.4:
     dependencies:
-      '@swc/helpers': 0.5.17
+      '@swc/helpers': 0.5.18
       brotli: 1.3.3
       clone: 2.1.2
       dfa: 1.2.0
@@ -23589,7 +23631,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
     dependencies:
       '@formatjs/intl-localematcher': 0.6.2
       '@orama/orama': 3.1.16
@@ -23609,7 +23651,7 @@ snapshots:
       unist-util-visit: 5.0.0
     optionalDependencies:
       '@types/react': 19.2.2
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
     transitivePeerDependencies:
@@ -23624,14 +23666,14 @@ snapshots:
       unist-util-visit: 5.0.0
       zod: 3.25.76
 
-  fumadocs-mdx@11.6.9(@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1))(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)):
+  fumadocs-mdx@11.6.9(@fumadocs/mdx-remote@1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1))(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)):
     dependencies:
       '@mdx-js/mdx': 3.1.1
       '@standard-schema/spec': 1.0.0
       chokidar: 4.0.3
       esbuild: 0.25.11
       estree-util-value-to-estree: 3.4.0
-      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       js-yaml: 4.1.0
       lru-cache: 11.2.2
       picocolors: 1.1.1
@@ -23640,17 +23682,17 @@ snapshots:
       unist-util-visit: 5.0.0
       zod: 3.25.76
     optionalDependencies:
-      '@fumadocs/mdx-remote': 1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
-      vite: 6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      '@fumadocs/mdx-remote': 1.3.0(fumadocs-core@15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      vite: 6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
     transitivePeerDependencies:
       - supports-color
 
-  fumadocs-twoslash@3.1.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(typescript@5.9.3):
+  fumadocs-twoslash@3.1.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(typescript@5.9.3):
     dependencies:
       '@radix-ui/react-popover': 1.1.15(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@shikijs/twoslash': 3.13.0(typescript@5.9.3)
-      fumadocs-ui: 15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14)
+      fumadocs-ui: 15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14)
       mdast-util-from-markdown: 2.0.2
       mdast-util-gfm: 3.1.0
       mdast-util-to-hast: 13.2.0
@@ -23683,7 +23725,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14):
+  fumadocs-ui@15.5.4(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)(tailwindcss@4.1.14):
     dependencies:
       '@radix-ui/react-accordion': 1.2.12(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       '@radix-ui/react-collapsible': 1.1.12(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
@@ -23696,7 +23738,7 @@ snapshots:
       '@radix-ui/react-slot': 1.2.3(@types/react@19.2.2)(react@19.2.1)
       '@radix-ui/react-tabs': 1.1.13(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       class-variance-authority: 0.7.1
-      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      fumadocs-core: 15.5.4(@types/react@19.2.2)(next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1))(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       lodash.merge: 4.6.2
       next-themes: 0.4.6(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       postcss-selector-parser: 7.1.0
@@ -23707,7 +23749,7 @@ snapshots:
       tailwind-merge: 3.3.1
     optionalDependencies:
       '@types/react': 19.2.2
-      next: 15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
+      next: 16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1)
       tailwindcss: 4.1.14
     transitivePeerDependencies:
       - '@oramacloud/client'
@@ -25503,28 +25545,29 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  next@15.5.9(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
+  next@16.1.5(@babel/core@7.28.4)(@opentelemetry/api@1.9.0)(@playwright/test@1.51.1)(babel-plugin-react-compiler@19.1.0-rc.2)(react-dom@19.2.1(react@19.2.1))(react@19.2.1):
     dependencies:
-      '@next/env': 15.5.9
+      '@next/env': 16.1.5
       '@swc/helpers': 0.5.15
-      caniuse-lite: 1.0.30001760
+      baseline-browser-mapping: 2.9.19
+      caniuse-lite: 1.0.30001766
       postcss: 8.4.31
       react: 19.2.1
       react-dom: 19.2.1(react@19.2.1)
       styled-jsx: 5.1.6(@babel/core@7.28.4)(react@19.2.1)
     optionalDependencies:
-      '@next/swc-darwin-arm64': 15.5.7
-      '@next/swc-darwin-x64': 15.5.7
-      '@next/swc-linux-arm64-gnu': 15.5.7
-      '@next/swc-linux-arm64-musl': 15.5.7
-      '@next/swc-linux-x64-gnu': 15.5.7
-      '@next/swc-linux-x64-musl': 15.5.7
-      '@next/swc-win32-arm64-msvc': 15.5.7
-      '@next/swc-win32-x64-msvc': 15.5.7
+      '@next/swc-darwin-arm64': 16.1.5
+      '@next/swc-darwin-x64': 16.1.5
+      '@next/swc-linux-arm64-gnu': 16.1.5
+      '@next/swc-linux-arm64-musl': 16.1.5
+      '@next/swc-linux-x64-gnu': 16.1.5
+      '@next/swc-linux-x64-musl': 16.1.5
+      '@next/swc-win32-arm64-msvc': 16.1.5
+      '@next/swc-win32-x64-msvc': 16.1.5
       '@opentelemetry/api': 1.9.0
       '@playwright/test': 1.51.1
       babel-plugin-react-compiler: 19.1.0-rc.2
-      sharp: 0.34.4
+      sharp: 0.34.5
     transitivePeerDependencies:
       - '@babel/core'
       - babel-plugin-macros
@@ -26908,34 +26951,36 @@ snapshots:
 
   setimmediate@1.0.5: {}
 
-  sharp@0.34.4:
+  sharp@0.34.5:
     dependencies:
       '@img/colour': 1.0.0
       detect-libc: 2.1.2
       semver: 7.7.3
     optionalDependencies:
-      '@img/sharp-darwin-arm64': 0.34.4
-      '@img/sharp-darwin-x64': 0.34.4
-      '@img/sharp-libvips-darwin-arm64': 1.2.3
-      '@img/sharp-libvips-darwin-x64': 1.2.3
-      '@img/sharp-libvips-linux-arm': 1.2.3
-      '@img/sharp-libvips-linux-arm64': 1.2.3
-      '@img/sharp-libvips-linux-ppc64': 1.2.3
-      '@img/sharp-libvips-linux-s390x': 1.2.3
-      '@img/sharp-libvips-linux-x64': 1.2.3
-      '@img/sharp-libvips-linuxmusl-arm64': 1.2.3
-      '@img/sharp-libvips-linuxmusl-x64': 1.2.3
-      '@img/sharp-linux-arm': 0.34.4
-      '@img/sharp-linux-arm64': 0.34.4
-      '@img/sharp-linux-ppc64': 0.34.4
-      '@img/sharp-linux-s390x': 0.34.4
-      '@img/sharp-linux-x64': 0.34.4
-      '@img/sharp-linuxmusl-arm64': 0.34.4
-      '@img/sharp-linuxmusl-x64': 0.34.4
-      '@img/sharp-wasm32': 0.34.4
-      '@img/sharp-win32-arm64': 0.34.4
-      '@img/sharp-win32-ia32': 0.34.4
-      '@img/sharp-win32-x64': 0.34.4
+      '@img/sharp-darwin-arm64': 0.34.5
+      '@img/sharp-darwin-x64': 0.34.5
+      '@img/sharp-libvips-darwin-arm64': 1.2.4
+      '@img/sharp-libvips-darwin-x64': 1.2.4
+      '@img/sharp-libvips-linux-arm': 1.2.4
+      '@img/sharp-libvips-linux-arm64': 1.2.4
+      '@img/sharp-libvips-linux-ppc64': 1.2.4
+      '@img/sharp-libvips-linux-riscv64': 1.2.4
+      '@img/sharp-libvips-linux-s390x': 1.2.4
+      '@img/sharp-libvips-linux-x64': 1.2.4
+      '@img/sharp-libvips-linuxmusl-arm64': 1.2.4
+      '@img/sharp-libvips-linuxmusl-x64': 1.2.4
+      '@img/sharp-linux-arm': 0.34.5
+      '@img/sharp-linux-arm64': 0.34.5
+      '@img/sharp-linux-ppc64': 0.34.5
+      '@img/sharp-linux-riscv64': 0.34.5
+      '@img/sharp-linux-s390x': 0.34.5
+      '@img/sharp-linux-x64': 0.34.5
+      '@img/sharp-linuxmusl-arm64': 0.34.5
+      '@img/sharp-linuxmusl-x64': 0.34.5
+      '@img/sharp-wasm32': 0.34.5
+      '@img/sharp-win32-arm64': 0.34.5
+      '@img/sharp-win32-ia32': 0.34.5
+      '@img/sharp-win32-x64': 0.34.5
     optional: true
 
   shebang-command@2.0.0:
@@ -27347,10 +27392,10 @@ snapshots:
       jest-worker: 27.5.1
       schema-utils: 4.3.3
       serialize-javascript: 6.0.2
-      terser: 5.44.1
+      terser: 5.46.0
       webpack: 5.98.0
 
-  terser@5.44.1:
+  terser@5.46.0:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.15.0
@@ -27756,23 +27801,23 @@ snapshots:
       string_decoder: 1.3.0
       util-deprecate: 1.0.2
 
-  vite-dev-rpc@1.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)):
+  vite-dev-rpc@1.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)):
     dependencies:
       birpc: 2.6.1
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
-      vite-hot-client: 2.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
+      vite-hot-client: 2.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
 
-  vite-hot-client@2.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)):
+  vite-hot-client@2.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)):
     dependencies:
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
 
-  vite-node@2.1.9(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1):
+  vite-node@2.1.9(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0):
     dependencies:
       cac: 6.7.14
       debug: 4.4.3
       es-module-lexer: 1.7.0
       pathe: 1.1.2
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
     transitivePeerDependencies:
       - '@types/node'
       - less
@@ -27784,13 +27829,13 @@ snapshots:
       - supports-color
       - terser
 
-  vite-node@2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1):
+  vite-node@2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0):
     dependencies:
       cac: 6.7.14
       debug: 4.4.3
       es-module-lexer: 1.7.0
       pathe: 1.1.2
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
     transitivePeerDependencies:
       - '@types/node'
       - less
@@ -27802,39 +27847,39 @@ snapshots:
       - supports-color
       - terser
 
-  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)):
+  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       '@types/eslint': 8.56.12
       eslint: 8.57.1
       rollup: 2.79.2
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
 
-  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)):
+  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       '@types/eslint': 8.56.12
       eslint: 8.57.1
       rollup: 2.79.2
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
-  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)):
+  vite-plugin-eslint@1.8.1(eslint@8.57.1)(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       '@types/eslint': 8.56.12
       eslint: 8.57.1
       rollup: 2.79.2
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
 
-  vite-plugin-externalize-deps@0.8.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)):
+  vite-plugin-externalize-deps@0.8.0(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)):
     dependencies:
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
 
-  vite-plugin-externalize-deps@0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)):
+  vite-plugin-externalize-deps@0.8.0(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)):
     dependencies:
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
 
-  vite-plugin-inspect@11.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)):
+  vite-plugin-inspect@11.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)):
     dependencies:
       ansis: 3.17.0
       debug: 4.4.3
@@ -27844,12 +27889,12 @@ snapshots:
       perfect-debounce: 1.0.0
       sirv: 3.0.2
       unplugin-utils: 0.2.5
-      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1)
-      vite-dev-rpc: 1.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1))
+      vite: 6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1)
+      vite-dev-rpc: 1.1.0(vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1))
     transitivePeerDependencies:
       - supports-color
 
-  vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1):
+  vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.6
@@ -27858,9 +27903,9 @@ snapshots:
       '@types/node': 20.19.22
       fsevents: 2.3.3
       lightningcss: 1.30.1
-      terser: 5.44.1
+      terser: 5.46.0
 
-  vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1):
+  vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0):
     dependencies:
       esbuild: 0.21.5
       postcss: 8.5.6
@@ -27869,9 +27914,9 @@ snapshots:
       '@types/node': 24.8.1
       fsevents: 2.3.3
       lightningcss: 1.30.1
-      terser: 5.44.1
+      terser: 5.46.0
 
-  vite@6.4.0(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1):
+  vite@6.4.0(@types/node@20.19.22)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.3)
@@ -27884,11 +27929,11 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       lightningcss: 1.30.1
-      terser: 5.44.1
+      terser: 5.46.0
       tsx: 4.20.6
       yaml: 2.8.1
 
-  vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1):
+  vite@6.4.0(@types/node@22.15.2)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.3)
@@ -27901,12 +27946,12 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       lightningcss: 1.30.1
-      terser: 5.44.1
+      terser: 5.46.0
       tsx: 4.20.6
       yaml: 2.8.1
     optional: true
 
-  vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.44.1)(tsx@4.20.6)(yaml@2.8.1):
+  vite@6.4.0(@types/node@24.8.1)(jiti@2.6.1)(lightningcss@1.30.1)(terser@5.46.0)(tsx@4.20.6)(yaml@2.8.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.3)
@@ -27919,7 +27964,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       lightningcss: 1.30.1
-      terser: 5.44.1
+      terser: 5.46.0
       tsx: 4.20.6
       yaml: 2.8.1
 
@@ -27932,10 +27977,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vitest@2.1.9(@types/node@20.19.22)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(terser@5.44.1):
+  vitest@2.1.9(@types/node@20.19.22)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(terser@5.46.0):
     dependencies:
       '@vitest/expect': 2.1.9
-      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1))
+      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@20.19.22)(typescript@5.9.3))(vite@5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0))
       '@vitest/pretty-format': 2.1.9
       '@vitest/runner': 2.1.9
       '@vitest/snapshot': 2.1.9
@@ -27951,8 +27996,8 @@ snapshots:
       tinyexec: 0.3.2
       tinypool: 1.1.1
       tinyrainbow: 1.2.0
-      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
-      vite-node: 2.1.9(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
+      vite-node: 2.1.9(@types/node@20.19.22)(lightningcss@1.30.1)(terser@5.46.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 20.19.22
@@ -27969,10 +28014,10 @@ snapshots:
       - supports-color
       - terser
 
-  vitest@2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@21.1.2(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1):
+  vitest@2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@21.1.2(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0):
     dependencies:
       '@vitest/expect': 2.1.9
-      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       '@vitest/pretty-format': 2.1.9
       '@vitest/runner': 2.1.9
       '@vitest/snapshot': 2.1.9
@@ -27988,8 +28033,8 @@ snapshots:
       tinyexec: 0.3.2
       tinypool: 1.1.1
       tinyrainbow: 1.2.0
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
-      vite-node: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
+      vite-node: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.8.1
@@ -28006,10 +28051,10 @@ snapshots:
       - supports-color
       - terser
 
-  vitest@2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.44.1):
+  vitest@2.1.9(@types/node@24.8.1)(@vitest/ui@2.1.9)(jsdom@25.0.1(canvas@2.11.2(encoding@0.1.13)))(lightningcss@1.30.1)(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(terser@5.46.0):
     dependencies:
       '@vitest/expect': 2.1.9
-      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1))
+      '@vitest/mocker': 2.1.9(msw@2.11.5(@types/node@24.8.1)(typescript@5.9.3))(vite@5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0))
       '@vitest/pretty-format': 2.1.9
       '@vitest/runner': 2.1.9
       '@vitest/snapshot': 2.1.9
@@ -28025,8 +28070,8 @@ snapshots:
       tinyexec: 0.3.2
       tinypool: 1.1.1
       tinyrainbow: 1.2.0
-      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
-      vite-node: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.44.1)
+      vite: 5.4.21(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
+      vite-node: 2.1.9(@types/node@24.8.1)(lightningcss@1.30.1)(terser@5.46.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.8.1
@@ -28063,7 +28108,7 @@ snapshots:
     transitivePeerDependencies:
       - debug
 
-  watchpack@2.4.4:
+  watchpack@2.5.1:
     dependencies:
       glob-to-regexp: 0.4.1
       graceful-fs: 4.2.11
@@ -28107,7 +28152,7 @@ snapshots:
       schema-utils: 4.3.3
       tapable: 2.3.0
       terser-webpack-plugin: 5.3.16(webpack@5.98.0)
-      watchpack: 2.4.4
+      watchpack: 2.5.1
       webpack-sources: 3.3.3
     transitivePeerDependencies:
       - '@swc/core'
