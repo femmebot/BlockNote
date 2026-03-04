@@ -50,7 +50,7 @@
     "@ai-sdk/openai": "^2.0.52",
     "@ai-sdk/openai-compatible": "^1.0.22",
     "@blocknote/xl-ai": "workspace:*",
-    "@hono/node-server": "^1.19.5",
+    "@hono/node-server": "^1.19.10",
     "ai": "^5.0.102",
     "hono": "^4.10.3"
   },
